@@ -1,0 +1,10 @@
+/node_modules/
+/.next/
+/.env
+/.env.local
+/data/
+/.runtime/
+/.npm-cache/
+/public/arsip/
+/public/editor/tinymce/
+*.tsbuildinfo

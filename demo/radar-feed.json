@@ -1,0 +1,22 @@
+[
+  {
+    "id": 10001,
+    "title": "Riverside library starts lending home repair kits",
+    "score": 82,
+    "region": "regional",
+    "sources": [
+      {
+        "title": "Experimental tool library opens in Riverside",
+        "url": "https://example.org/demo/tool-library",
+        "publisher": "Fictional Riverside Library",
+        "excerpt": "Demo evidence only. The Riverside library catalog lists ten hand-tool kits available for one-week loans."
+      },
+      {
+        "title": "Borrowing repair tools at the Riverside branch",
+        "url": "https://example.net/demo/repair-kits",
+        "publisher": "Fictional Neighborhood Desk",
+        "excerpt": "Demo evidence only. A visit to the Riverside library confirmed that ten hand-tool kits are listed for one-week loans."
+      }
+    ]
+  }
+]

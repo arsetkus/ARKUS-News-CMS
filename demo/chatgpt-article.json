@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "externalId": "chatgpt:arkus-demo-riverwalk",
+  "origin": { "platform": "chatgpt" },
+  "title": "New signs guide walkers to the Riverwalk bridge",
+  "slug": "demo-riverwalk-signs",
+  "summary": "The bridge now has signs showing the nearest bus stops, ramps, and bike routes.",
+  "body": { "format": "html", "content": "<p>This fictional article tests the ARKUS draft import. New wayfinding signs lead visitors to the Riverwalk bridge from the nearby bus stops and cycling paths.</p><p>The signs also show which approach has a ramp and where visitors can rest along the route.</p>" },
+  "category": "local",
+  "tags": ["riverwalk", "walking routes"],
+  "seo": { "title": "New signs guide walkers to the Riverwalk bridge", "description": "Example article for testing editorial draft imports in ARKUS News CMS." },
+  "sources": [{ "title": "Illustrative project announcement", "publisher": "Fictional Riverside Public Works", "url": "https://example.org/demo/riverwalk-signs" }],
+  "verification": { "checkedAt": "2026-11-28T09:30:00+00:00", "notes": "Fixture timestamp for this fictional example." },
+  "illustration": { "filename": "bridge.webp", "caption": "Illustration of the Riverwalk bridge.", "alt": "People cross a pedestrian bridge over a blue river." }
+}

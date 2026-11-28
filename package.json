@@ -1,0 +1,44 @@
+{
+  "name": "arkus-news-cms",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node --env-file-if-exists=.env scripts/setup.mjs",
+    "facebook:preview": "node --env-file-if-exists=.env scripts/facebook-autopost.mjs --preview",
+    "facebook:post": "node --env-file-if-exists=.env scripts/facebook-autopost.mjs",
+    "predev": "node --env-file-if-exists=.env scripts/copy-editor-assets.mjs",
+    "dev": "next dev --hostname 127.0.0.1 --port 34128",
+    "prebuild": "node --env-file-if-exists=.env scripts/copy-editor-assets.mjs",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 34128",
+    "types": "node --env-file-if-exists=.env node_modules/payload/bin.js generate:types",
+    "import-map": "node --env-file-if-exists=.env node_modules/payload/bin.js generate:importmap",
+    "migrate": "node --env-file-if-exists=.env node_modules/payload/bin.js migrate",
+    "seed": "node --env-file-if-exists=.env --import tsx scripts/seed.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": "^22.23.5 || ^24.22.3 || >=26.13.1"
+  },
+  "dependencies": {
+    "@payloadcms/db-sqlite": "3.94.1",
+    "@payloadcms/next": "3.94.1",
+    "@payloadcms/ui": "3.94.1",
+    "graphql": "^16.11.0",
+    "next": "16.4.6",
+    "parse5": "8.1.1",
+    "payload": "3.94.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "sharp": "0.35.5",
+    "tinymce": "8.10.2",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.0"
+  }
+}
